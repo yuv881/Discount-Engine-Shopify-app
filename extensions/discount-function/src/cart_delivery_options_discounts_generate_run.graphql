@@ -1,0 +1,21 @@
+query DeliveryInput {
+  cart {
+    deliveryGroups {
+      id
+      deliveryOptions {
+        handle
+        title
+        cost {
+          amount
+          currencyCode
+        }
+      }
+    }
+  }
+  discount {
+    discountClasses
+    metafield(namespace: "discount_engine", key: "all_discount") {
+      value
+    }
+  }
+}
